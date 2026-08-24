@@ -1,0 +1,12 @@
+
+# Virtual environment
+.venv/
+
+# Large datasets
+data/raw/retail_clean_dataset/sales_transactions.csv
+data/raw/retail_contaminated_dataset/sales_transactions.csv
+data/processed/sales_transactions_clean.csv
+notebooks/foresight_powerbi/sales_clean.csv
+
+# Large Power BI archive
+notebooks/foresight_powerbi.zip
