@@ -10,3 +10,9 @@ notebooks/foresight_powerbi/sales_clean.csv
 
 # Large Power BI archive
 notebooks/foresight_powerbi.zip
+# Large Power BI archive 
+notebooks/foresight_powerbi.zip
+
+# Python cache
+__pycache__/
+*.pyc
